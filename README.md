@@ -1,8 +1,8 @@
-# EdgeBoard Robotaxi · 视觉智能车
+# EdgeBoard 人工智能模型组 · 视觉智能车
 
 全国大学生智能汽车竞赛 · 华东交通大学 Genesis 起源智能车队
 
-[B 站实车演示](https://www.bilibili.com/video/BV184bVzVEv7/) · [四段实车录像](https://github.com/goatwzz/EdgeBoard-Robotaxi/releases/tag/v1.0.0) · [硬件方案与 PCB](hardware/) · [原理图下载](hardware/schematics.zip)
+[B 站实车演示](https://www.bilibili.com/video/BV184bVzVEv7/) · [四段实车录像](https://github.com/goatwzz/EdgeBoard-AI-Model-Car/releases/tag/v1.0.0) · [硬件方案与 PCB](hardware/) · [原理图下载](hardware/schematics.zip)
 
 百度 EdgeBoard 负责视觉感知与路径决策，英飞凌 TC264D 负责底盘控制。项目将传统赛道边线识别与 YOLOv3 目标检测结合，用于处理环岛、十字路口、坡道及停车等场景。
 
@@ -47,7 +47,7 @@ flowchart TD
 普通电脑安装 CMake 和 C++17 编译器后，可独立验证控制帧。
 
 ```sh
-cmake -S . -B build-host -DROBOTAXI_EDGEBOARD=OFF
+cmake -S . -B build-host -DSMARTCAR_EDGEBOARD=OFF
 cmake --build build-host --config Release
 ctest --test-dir build-host -C Release --output-on-failure
 ```

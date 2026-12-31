@@ -303,7 +303,7 @@ public:
     if (!isOpen)
       return;
 
-    for (auto byte : robotaxi::controlFrame(speed, servo_error))
+    for (auto byte : smartcar::controlFrame(speed, servo_error))
       transmitByte(byte);
   }
 

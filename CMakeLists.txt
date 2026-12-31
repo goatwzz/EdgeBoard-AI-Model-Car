@@ -1,8 +1,8 @@
 cmake_minimum_required(VERSION 3.10)
-project(EdgeBoardRobotaxi LANGUAGES CXX)
+project(EdgeBoardSmartCar LANGUAGES CXX)
 
-option(ROBOTAXI_EDGEBOARD "Build the vehicle binaries with the EdgeBoard SDK" ON)
-if(ROBOTAXI_EDGEBOARD)
+option(SMARTCAR_EDGEBOARD "Build the vehicle binaries with the EdgeBoard SDK" ON)
+if(SMARTCAR_EDGEBOARD)
     add_subdirectory(src)
     foreach(name icar detection calibration camera collection img2video)
         set_target_properties(${name} PROPERTIES RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}")
