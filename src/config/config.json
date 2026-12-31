@@ -1,0 +1,33 @@
+{
+    "base_speed":2.0,
+    "straight_speed":2.7,
+    "crossEnable": true,
+    "ringEnable": true,
+    "debug": false,
+    "bridgeEnable": true,
+    "chargeEnable": true,
+    "caterEnable": true,
+    "laybyEnable": true,
+    "parkingEnable": true,
+    "obstacleEnable":true,
+    "saveImg": false,
+    "show_image":false,   
+    "score": 0.6,
+    "speedDown":    1.1,
+    "speedbridge":  1.6,
+    "speedobstacle":1.4,
+    "speedcharge":  1.4,
+    "speedcater" :  2.5,
+    "speedlaby"  :  1.5,
+    "speedring"  :  2.0,
+    "model": "../res/model/yolov3_mobilenet_v1",
+    "video": "../res/samples/demo/samples.mp4",
+    "record": [
+        {
+            "#base_speed":"基准速度",
+            "#model": "模型路径(../res/model/yolov3_mobilenet_v1)",
+            "#video": "视频路径(../res/samples/video_demo.mp4)",
+            "#score": "AI检测置信度[0,1]"
+        }
+    ]
+}

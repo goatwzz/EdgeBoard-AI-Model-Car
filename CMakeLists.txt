@@ -1,0 +1,18 @@
+cmake_minimum_required(VERSION 3.10)
+project(EdgeBoardRobotaxi LANGUAGES CXX)
+
+option(ROBOTAXI_EDGEBOARD "Build the vehicle binaries with the EdgeBoard SDK" ON)
+if(ROBOTAXI_EDGEBOARD)
+    add_subdirectory(src)
+    foreach(name icar detection calibration camera collection img2video)
+        set_target_properties(${name} PROPERTIES RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}")
+    endforeach()
+endif()
+
+include(CTest)
+if(BUILD_TESTING)
+    add_executable(control_frame_test tests/control_frame_test.cpp)
+    target_include_directories(control_frame_test PRIVATE src/include)
+    target_compile_features(control_frame_test PRIVATE cxx_std_17)
+    add_test(NAME control_frame COMMAND control_frame_test)
+endif()
